@@ -1,0 +1,23 @@
+{
+  "imagePath": "image-targets/poster1_luminance.png",
+  "metadata": null,
+  "name": "poster1",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 100,
+    "width": 1200,
+    "height": 1600,
+    "isRotated": false,
+    "originalWidth": 1200,
+    "originalHeight": 1800
+  },
+  "resources": {
+    "originalImage": "poster1_original.png",
+    "croppedImage": "poster1_cropped.png",
+    "thumbnailImage": "poster1_thumbnail.png",
+    "luminanceImage": "poster1_luminance.png"
+  },
+  "created": 1774490731911,
+  "updated": 1774490731911
+}

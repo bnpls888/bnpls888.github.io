@@ -1,0 +1,23 @@
+{
+  "imagePath": "image-targets/placeholderTarget_luminance.jpg",
+  "metadata": null,
+  "name": "placeholderTarget",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 117,
+    "width": 1445,
+    "height": 1927,
+    "isRotated": false,
+    "originalWidth": 1445,
+    "originalHeight": 2160
+  },
+  "resources": {
+    "originalImage": "placeholderTarget_original.jpg",
+    "croppedImage": "placeholderTarget_cropped.jpg",
+    "thumbnailImage": "placeholderTarget_thumbnail.jpg",
+    "luminanceImage": "placeholderTarget_luminance.jpg"
+  },
+  "created": 1774637766508,
+  "updated": 1774637766508
+}
